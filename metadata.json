@@ -1,0 +1,6 @@
+{
+  "name": "KrishiBazar",
+  "description": "A modern, professional grocery and farm-to-table vegetable delivery application with local Room DB, order tracking, admin controls, and Gemini-powered recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
